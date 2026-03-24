@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3</title>
+</head>
+<body>
+    <script>
+        const startDiv = document.createElement('div');
+
+        const list = document.createElement('ul');
+
+        const firstElement = document.createElement('li');
+        firstElement.textContent= "First Element";
+        list.appendChild(firstElement);
+
+        const SecoundElement = document.createElement('li');
+        SecoundElement.textContent= "Secound Element";
+        list.appendChild(SecoundElement);
+
+        const thirdElement = document.createElement('li');
+        thirdElement.textContent= "Third Element";
+        list.appendChild(thirdElement);
+
+        const fourElement = document.createElement('li');
+        fourElement.textContent= "four Element";
+        list.appendChild(fourElement);
+
+        startDiv.appendChild(list);
+        document.body.appendChild(startDiv);
+    </script>
+</body>
+</html>

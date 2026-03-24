@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 4</title>
+</head>
+<body>
+    <h1>H1 before div</h1>
+    <div class="main">
+        <h1>Hello World</h1>
+        <p>Hi, I am Salam</p>
+        <div id="inner">
+            <h5>inner div</h5>
+        </div>
+    </div>
+    <script>
+        const newContant = document.createElement('h1');
+        newContant.textContent= "NEEW CONTENT";
+        const divContant = document.getElementsByClassName('main');
+        
+        document.body.replaceChild(newContant, divContant[0]);
+    </script>
+</body>
+</html>
